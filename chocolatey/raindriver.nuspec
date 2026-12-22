@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>raindriver</id>
+    <version>2.2.0</version>
+    <packageSourceUrl>https://github.com/raincleaner/RainDriver/tree/main/chocolatey</packageSourceUrl>
+    <owners>raincleaner</owners>
+    <title>Rain Driver</title>
+    <authors>Tomislav Vasilev</authors>
+    <projectUrl>https://raincleaner.eu/driver</projectUrl>
+    <iconUrl>https://raincleaner.eu/assets/driver-icon-256.png</iconUrl>
+    <copyright>2026 T. Vasilev</copyright>
+    <licenseUrl>https://raincleaner.eu/terms</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <docsUrl>https://raincleaner.eu/guides</docsUrl>
+    <releaseNotes>https://github.com/raincleaner/RainDriver/releases/tag/v2.2.0</releaseNotes>
+    <tags>raindriver driver drivers driver-backup driver-update device-manager utility freemium admin</tags>
+    <summary>Backs up Windows drivers before a reinstall, explains Device Manager codes and finds driver updates at official sources.</summary>
+    <description><![CDATA[Rain Driver backs up the drivers of a Windows PC, explains device problems and looks for updates at official sources. It changes nothing until you confirm.
+
+## Free
+- **Driver Passport** - saves the third-party driver packages of this PC, with a SHA-256 checksum for every file.
+- **Rescue Bundle** - the same copy with its own restore script, for use after a Windows reinstall.
+- **Problem Doctor** - explains Device Manager codes such as 10, 28 and 43.
+- **Driver updates one at a time** - from Windows Update and the hardware makers, never from driver-pack sites. A restore point and a copy of the old driver come first.
+
+## Pro (optional, paid)
+- One-click restore from a Passport, update all drivers with one click, one-click removal of old driver versions.
+
+## Notes
+- This package installs the edition for Windows 10 and 11 (64-bit and 32-bit). The edition for Windows 7 and 8.1 is on the website.
+- The installer and the program are code-signed by Where2Go LTD.
+]]></description>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
