@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>raindriver</id>
-    <version>2.2.0</version>
+    <version>2.2.1</version>
     <packageSourceUrl>https://github.com/raincleaner/RainDriver/tree/main/chocolatey</packageSourceUrl>
     <owners>raincleaner</owners>
     <title>Rain Driver</title>
@@ -13,7 +13,7 @@
     <licenseUrl>https://raincleaner.eu/terms</licenseUrl>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
     <docsUrl>https://raincleaner.eu/guides</docsUrl>
-    <releaseNotes>https://github.com/raincleaner/RainDriver/releases/tag/v2.2.0</releaseNotes>
+    <releaseNotes>https://github.com/raincleaner/RainDriver/releases/tag/v2.2.1</releaseNotes>
     <tags>raindriver driver drivers driver-backup driver-update device-manager utility freemium admin</tags>
     <summary>Backs up Windows drivers before a reinstall, explains Device Manager codes and finds driver updates at official sources.</summary>
     <description><![CDATA[Rain Driver backs up the drivers of a Windows PC, explains device problems and looks for updates at official sources. It changes nothing until you confirm.
